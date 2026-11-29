@@ -133,6 +133,7 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |     `drizzle`      |    <img src="./icons/Drizzle-Dark.svg" width="48">    |
 |     `dynamodb`     |   <img src="./icons/DynamoDB-Dark.svg" width="48">    |
 |     `eclipse`      |    <img src="./icons/Eclipse-Dark.svg" width="48">    |
+|      `effect`      |    <img src="./icons/Effect-Dark.svg" width="48">     |
 |  `elasticsearch`   | <img src="./icons/Elasticsearch-Dark.svg" width="48"> |
 |     `electron`     |      <img src="./icons/Electron.svg" width="48">      |
 |      `elixir`      |    <img src="./icons/Elixir-Dark.svg" width="48">     |
@@ -207,6 +208,7 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |      `matlab`      |    <img src="./icons/Matlab-Dark.svg" width="48">     |
 |      `maven`       |     <img src="./icons/Maven-Dark.svg" width="48">     |
 |       `mint`       |     <img src="./icons/Mint-Dark.svg" width="48">      |
+|       `mise`       |     <img src="./icons/Mise-Dark.svg" width="48">      |
 |     `misskey`      |    <img src="./icons/Misskey-Dark.svg" width="48">    |
 |     `mongodb`      |      <img src="./icons/MongoDB.svg" width="48">       |
 |       `msw`        |      <img src="./icons/MSW-Dark.svg" width="48">      |
@@ -230,6 +232,7 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |    `openshift`     |     <img src="./icons/OpenShift.svg" width="48">      |
 |    `openstack`     |   <img src="./icons/OpenStack-Dark.svg" width="48">   |
 |  `opentelemetry`   | <img src="./icons/OpenTelemetry-Dark.svg" width="48"> |
+|       `oxc`        |      <img src="./icons/Oxc-Dark.svg" width="48">      |
 |       `p5js`       |        <img src="./icons/p5js.svg" width="48">        |
 |       `perl`       |        <img src="./icons/Perl.svg" width="48">        |
 |        `ps`        |     <img src="./icons/Photoshop.svg" width="48">      |
@@ -271,7 +274,13 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |      `rocket`      |       <img src="./icons/Rocket.svg" width="48">       |
 |     `rollupjs`     |   <img src="./icons/RollupJS-Dark.svg" width="48">    |
 |       `ros`        |      <img src="./icons/ROS-Dark.svg" width="48">      |
+|     `rsbuild`      |    <img src="./icons/Rsbuild-Dark.svg" width="48">    |
+|     `rsdoctor`     |   <img src="./icons/Rsdoctor-Dark.svg" width="48">    |
+|      `rslib`       |     <img src="./icons/Rslib-Dark.svg" width="48">     |
+|      `rslint`      |    <img src="./icons/Rslint-Dark.svg" width="48">     |
 |      `rspack`      |    <img src="./icons/Rspack-Dark.svg" width="48">     |
+|     `rspress`      |    <img src="./icons/Rspress-Dark.svg" width="48">    |
+|      `rstest`      |    <img src="./icons/Rstest-Dark.svg" width="48">     |
 |       `ruby`       |        <img src="./icons/Ruby.svg" width="48">        |
 |       `rust`       |        <img src="./icons/Rust.svg" width="48">        |
 |       `sass`       |        <img src="./icons/Sass.svg" width="48">        |
@@ -311,6 +320,7 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |        `ts`        |     <img src="./icons/TypeScript.svg" width="48">     |
 |      `ubuntu`      |    <img src="./icons/Ubuntu-Dark.svg" width="48">     |
 |      `unity`       |     <img src="./icons/Unity-Dark.svg" width="48">     |
+|       `unjs`       |        <img src="./icons/UnJS.svg" width="48">        |
 |      `unreal`      |    <img src="./icons/UnrealEngine.svg" width="48">    |
 |        `v`         |       <img src="./icons/V-Dark.svg" width="48">       |
 |       `vala`       |        <img src="./icons/Vala.svg" width="48">        |
@@ -320,7 +330,9 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |       `vim`        |      <img src="./icons/VIM-Dark.svg" width="48">      |
 |   `visualstudio`   | <img src="./icons/VisualStudio-Dark.svg" width="48">  |
 |       `vite`       |     <img src="./icons/Vite-Dark.svg" width="48">      |
+|     `viteplus`     |   <img src="./icons/VitePlus-Dark.svg" width="48">    |
 |      `vitest`      |    <img src="./icons/Vitest-Dark.svg" width="48">     |
+|     `voidzero`     |      <img src="./icons/VoidZero.svg" width="48">      |
 |      `volta`       |     <img src="./icons/Volta-Dark.svg" width="48">     |
 |      `vscode`      |    <img src="./icons/VSCode-Dark.svg" width="48">     |
 |     `vscodium`     |   <img src="./icons/VSCodium-Dark.svg" width="48">    |
@@ -410,3 +422,9 @@ This is a fork of [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons
 
 - Copyright (c) 2022 tandpfun
 - Copyright (c) 2026 ysknsid25 (modifications in this fork)
+
+The MIT License does not cover the logos shown in the icons. All product names, logos and trademarks belong to their respective owners, and their use does not imply affiliation or endorsement. Before using an icon for anything else, check the owner's terms.
+
+Some icons are adapted from Creative Commons assets, including non-commercial ones. See [Icon licenses](./icon-licenses.md) for their authors and licenses.
+
+If you own a logo and want it removed, please [open an issue](https://github.com/ouka-lab/it-icons/issues).
