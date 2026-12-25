@@ -186,6 +186,7 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |        `js`        |     <img src="./icons/JavaScript.svg" width="48">     |
 |     `jenkins`      |    <img src="./icons/Jenkins-Dark.svg" width="48">    |
 |       `jest`       |        <img src="./icons/Jest.svg" width="48">        |
+|      `jotai`       |     <img src="./icons/Jotai-Dark.svg" width="48">     |
 |      `jquery`      |       <img src="./icons/JQuery.svg" width="48">       |
 |       `jsr`        |      <img src="./icons/JSR-Dark.svg" width="48">      |
 |      `julia`       |     <img src="./icons/Julia-Dark.svg" width="48">     |
@@ -234,6 +235,7 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |  `opentelemetry`   | <img src="./icons/OpenTelemetry-Dark.svg" width="48"> |
 |       `oxc`        |      <img src="./icons/Oxc-Dark.svg" width="48">      |
 |       `p5js`       |        <img src="./icons/p5js.svg" width="48">        |
+|     `pathpida`     |   <img src="./icons/Pathpida-Dark.svg" width="48">    |
 |       `perl`       |        <img src="./icons/Perl.svg" width="48">        |
 |        `ps`        |     <img src="./icons/Photoshop.svg" width="48">      |
 |       `php`        |      <img src="./icons/PHP-Dark.svg" width="48">      |
@@ -247,6 +249,7 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |     `postgres`     |  <img src="./icons/PostgreSQL-Dark.svg" width="48">   |
 |     `postman`      |      <img src="./icons/Postman.svg" width="48">       |
 |    `powershell`    |  <img src="./icons/Powershell-Dark.svg" width="48">   |
+|      `preact`      |    <img src="./icons/Preact-Dark.svg" width="48">     |
 |        `pr`        |      <img src="./icons/Premiere.svg" width="48">      |
 |     `prettier`     |   <img src="./icons/Prettier-Dark.svg" width="48">    |
 |      `prisma`      |       <img src="./icons/Prisma.svg" width="48">       |
@@ -257,12 +260,15 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |        `py`        |    <img src="./icons/Python-Dark.svg" width="48">     |
 |     `pytorch`      |    <img src="./icons/PyTorch-Dark.svg" width="48">    |
 |        `qt`        |      <img src="./icons/QT-Dark.svg" width="48">       |
+|       `qwik`       |     <img src="./icons/Qwik-Dark.svg" width="48">      |
 |        `r`         |       <img src="./icons/R-Dark.svg" width="48">       |
 |     `rabbitmq`     |   <img src="./icons/RabbitMQ-Dark.svg" width="48">    |
 |      `rails`       |       <img src="./icons/Rails.svg" width="48">        |
 |   `raspberrypi`    |  <img src="./icons/RaspberryPi-Dark.svg" width="48">  |
 |      `react`       |     <img src="./icons/React-Dark.svg" width="48">     |
 |    `reactivex`     |   <img src="./icons/ReactiveX-Dark.svg" width="48">   |
+|   `reactnative`    |  <img src="./icons/ReactNative-Dark.svg" width="48">  |
+|    `reactquery`    |  <img src="./icons/ReactQuery-Dark.svg" width="48">   |
 |      `redhat`      |    <img src="./icons/RedHat-Dark.svg" width="48">     |
 |      `redis`       |     <img src="./icons/Redis-Dark.svg" width="48">     |
 |      `redux`       |       <img src="./icons/Redux.svg" width="48">        |
@@ -352,6 +358,7 @@ Here's a list of all the icons currently supported. Feel free to open an issue t
 |       `yew`        |      <img src="./icons/Yew-Dark.svg" width="48">      |
 |       `zig`        |      <img src="./icons/Zig-Dark.svg" width="48">      |
 |       `zod`        |      <img src="./icons/Zod-Dark.svg" width="48">      |
+|     `zustand`      |      <img src="./icons/Zustand.svg" width="48">       |
 
 <!-- ICONS-LIST:END -->
 
