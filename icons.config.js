@@ -33,6 +33,7 @@ module.exports = {
   premiere: { aliases: ['pr'], readmeId: 'pr' },
   python: { aliases: ['py'], readmeId: 'py' },
   reactivex: { aliases: ['rxjs', 'rxjava'] },
+  reactquery: { aliases: ['tanstackquery'] },
   rollupjs: { aliases: ['rollup'] },
   sass: { aliases: ['scss'] },
   scala: { aliases: ['sc'] },
